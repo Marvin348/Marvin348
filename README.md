@@ -4,7 +4,7 @@ I'm a junior software developer from Germany with a strong interest in backend d
 
 I enjoy building applications, understanding how systems work under the hood and continuously improving my skills through hands-on projects.
 
-### 🛠️ Tech Stack
+### 🛠️ Tech Stac
 
 Languages: Go, TypeScript
 
